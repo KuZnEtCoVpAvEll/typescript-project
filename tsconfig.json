@@ -1,9 +1,9 @@
 {
   "compilerOptions": {
-    "target": "ES6",
+    "target": "ES2016",
     "module": "commonjs",
-    "strict": true,
+    "outDir": "dist",
     "rootDir": "src",
-    "outDir": "dist"
+    "strict": true
   }
 }
